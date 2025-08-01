@@ -1,0 +1,9 @@
+{
+  "request_id": "2025_08_01_abc690f71d0cc4903edbg",
+  "version": "SuperNet-104",
+  "error": "Cannot read image",
+  "error_info": {
+    "id": "image_decode_error",
+    "message": "Cannot read image"
+  }
+}

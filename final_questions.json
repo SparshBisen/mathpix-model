@@ -1,0 +1,59 @@
+[
+  {
+    "QuestionID": "Math-22",
+    "subject": "Mathematics",
+    "difficultyLevel": "medium",
+    "question": {
+      "question-text": "Let \\(\\mathrm{A}(6,8), \\mathrm{B}(10 \\cos \\alpha,-10 \\sin \\alpha)\\) and \\(\\mathrm{C}(-10 \\sin \\alpha, 10 \\cos \\alpha)\\), be the vertices of a triangle. If \\(\\mathrm{L}(\\mathrm{a}, 9)\\) and \\(\\mathrm{G}(\\mathrm{h}, \\mathrm{k})\\) be its orthocenter and centroid respectively, then ( \\(5 \\mathrm{a}-3 \\mathrm{~h}+6 \\mathrm{k}+100 \\sin 2 \\alpha\\) ) is equal to \\(\\qquad\\)\\\\",
+      "question-imageUrl": null,
+      "question-imageDescription": null,
+      "question-imageEmbedding": null
+    },
+    "options": {},
+    "correctOption": "a",
+    "explanation": {
+      "explanation-text": "All the three points \\(\\mathrm{A}, \\mathrm{B}, \\mathrm{C}\\) lie on the circle \\(x^{2}+y^{2}=100\\) so circumcentre is \\((0,0)\\)\\\\\n\\(\\stackrel{\\leftrightarrow}{\\mathrm{O}(0,0)} \\quad \\stackrel{\\mathrm{G}}{\\mathrm{G}(\\mathrm{h}, \\mathrm{k})} \\quad \\stackrel{\\mathrm{L}}{\\mathrm{L}}(\\mathrm{a}, 9)\\)\\\\\n\\(\\frac{\\mathrm{a}+0}{3}=\\mathrm{h} \\Rightarrow \\mathrm{a}=3 \\mathrm{~h}\\)\\\\\nand \\(\\frac{9+0}{3}=\\mathrm{k} \\Rightarrow \\mathrm{k}=3\\)\\\\\nalso centroid \\(\\frac{6+10 \\cos \\alpha-10 \\sin \\alpha}{3}=\\mathrm{h}\\)\\\\\n\\(\\Rightarrow 10(\\cos \\alpha-\\sin \\alpha)=3 \\mathrm{~h}-6\\)\\\\\nand \\(\\frac{8+10 \\cos \\alpha-10 \\sin \\alpha}{3}=\\mathrm{k}\\)\\\\\n\\(\\Rightarrow 10(\\cos \\alpha-\\sin \\alpha)=3 \\mathrm{k}-8=9-8=1\\)\\\\\non squaring \\(100(1-\\sin 2 \\alpha)=1\\)\\\\\n\\(\\Rightarrow 100 \\sin 2 \\alpha=99\\)\\\\\nfrom equ. (i) and (ii) we get \\(\\mathrm{h}=\\frac{7}{3}\\)\\\\\nNow \\(5 \\mathrm{a}-3 \\mathrm{~h}+6 \\mathrm{k}+100 \\sin 2 \\alpha\\)\\\\\n\\(=15 \\mathrm{~h}-3 \\mathrm{~h}+6 \\mathrm{k}+100 \\sin 2 \\alpha\\)\\\\\n\\(=12 \\times \\frac{7}{3}+18+99\\)\\\\\n\\(=145\\)\\\\",
+      "explanation-imageUrl": null,
+      "explanation-imageDescription": null,
+      "explanation-imageEmbedding": null
+    }
+  },
+  {
+    "QuestionID": "Math-23",
+    "subject": "Mathematics",
+    "difficultyLevel": "medium",
+    "question": {
+      "question-text": "Let the distance between two parallel lines be 5 units and a point P lie between the lines at a unit distance from one of them. An equilateral triangle PQR is formed such that Q lies on one of the parallel lines, while R lies on the other. Then \\((\\mathrm{QR})^{2}\\) is equal to \\(\\qquad\\) .\\\\",
+      "question-imageUrl": "tex_extracted/2025_08_01_a0aba6599f5a23b77cb1g/images/2025_08_01_a0aba6599f5a23b77cb1g-7",
+      "question-imageDescription": null,
+      "question-imageEmbedding": null
+    },
+    "options": {},
+    "correctOption": "b",
+    "explanation": {
+      "explanation-text": "\\\\\n\\includegraphics[max width=\\textwidth, center]{2025_08_01_a0aba6599f5a23b77cb1g-7}\\\\\n\\(\\mathrm{PR}=\\operatorname{cosec} \\theta, \\mathrm{PQ}=4 \\sec (30+\\theta)\\)\\\\\nFor equilateral\\\\\n\\(\\mathrm{d}=\\mathrm{PR}=\\mathrm{PQ}\\)\\\\\n\\(\\Rightarrow \\cos \\left(\\theta+30^{\\circ}\\right)=4 \\sin \\theta\\)\\\\\n\\(\\Rightarrow \\frac{\\sqrt{3}}{2} \\cos \\theta-\\frac{1}{2} \\sin \\theta=4 \\sin \\theta\\)\\\\\n\\(\\Rightarrow \\tan \\theta=\\frac{1}{3 \\sqrt{3}}\\)\\\\\n\\(\\mathrm{QR}^{2}=\\mathrm{d}^{2}=\\operatorname{cosec}^{2} \\theta=28\\)\\\\",
+      "explanation-imageUrl": null,
+      "explanation-imageDescription": null,
+      "explanation-imageEmbedding": null
+    }
+  },
+  {
+    "QuestionID": "Math-24",
+    "subject": "Mathematics",
+    "difficultyLevel": "medium",
+    "question": {
+      "question-text": "If \\(\\sum_{\\mathrm{r}=1}^{30} \\frac{\\mathrm{r}^{2}\\left({ }^{30} \\mathrm{C}_{\\mathrm{r}}\\right)^{2}}{{ }^{30} \\mathrm{C}_{\\mathrm{r}-1}}=\\alpha \\times 2^{29}\\), then \\(\\alpha\\) is equal to\\\\\n\\(\\qquad\\) .",
+      "question-imageUrl": null,
+      "question-imageDescription": null,
+      "question-imageEmbedding": null
+    },
+    "options": {},
+    "correctOption": "d",
+    "explanation": {
+      "explanation-text": "\\(\\sum_{\\mathrm{r}=1}^{30} \\frac{\\mathrm{r}^{2}\\left({ }^{30} \\mathrm{C}_{\\mathrm{r}}\\right)^{2}}{{ }^{30} \\mathrm{C}_{\\mathrm{r}-1}}\\)\\\\\n\\(=\\sum_{r=1}^{30} r^{2}\\left(\\frac{31-r}{r}\\right) \\cdot \\frac{30!}{r!(30-r)!}\\)\\\\\n\\(\\left(\\because \\frac{{ }^{30} \\mathrm{C}_{\\mathrm{r}}}{{ }^{30} \\mathrm{C}_{\\mathrm{r}-1}}=\\frac{30-\\mathrm{r}+1}{\\mathrm{r}}=\\frac{31-\\mathrm{r}}{\\mathrm{r}}\\right)\\)\\\\\n\\(=\\sum_{\\mathrm{r}=1}^{30} \\frac{(31-\\mathrm{r}) 30!}{(\\mathrm{r}-1)!(30-\\mathrm{r})!}\\)\\\\\n\\(=30 \\sum_{\\mathrm{r}=1}^{30} \\frac{(31-\\mathrm{r}) 29!}{(\\mathrm{r}-1)!(30-\\mathrm{r})!}\\)\\\\\n\\(=30 \\sum_{\\mathrm{r}=1}^{30}(30-\\mathrm{r}+1)^{29} \\mathrm{C}_{30-\\mathrm{r}}\\)\\\\\n\\(=30\\left(\\sum_{\\mathrm{r}=1}^{30}(31-\\mathrm{r})^{29} \\mathrm{C}_{30-\\mathrm{r}}+\\sum_{\\mathrm{r}=1}^{30}{ }^{29} \\mathrm{C}_{30-\\mathrm{r}}\\right)\\)\\\\\n\\(=30\\left(29 \\times 2^{28}+2^{29}\\right)=30(29+2) 2^{28}\\)\\\\\n\\(=15 \\times 31 \\times 2^{29}\\)\\\\\n\\(=465\\left(2^{29}\\right)\\)\\\\\n\\(\\alpha=465\\)\\\\",
+      "explanation-imageUrl": null,
+      "explanation-imageDescription": null,
+      "explanation-imageEmbedding": null
+    }
+  }
+]
